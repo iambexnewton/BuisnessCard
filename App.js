@@ -1,9 +1,13 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View, Image, ScrollView } from 'react-native';
+import { StyleSheet, Text, View, Image, ScrollView, Button, Linking } from 'react-native';
 import AntDesign from '@expo/vector-icons/AntDesign';
 
 
 export default function App() {
+	const contactMe = () => {
+	  Linking.openURL("mailto:iambexnewton@gmail.com");
+	};
+
   return (
     <ScrollView >
       <View style={styles.container}>
@@ -32,6 +36,8 @@ export default function App() {
           <AntDesign name="mail" size={24} color="black" />
           <AntDesign name="medium" size={24} color="black" />
         </View>
+
+        <Button title="Contact me" onPress={contactMe} />
         <Text style={{ padding: 10, fontSize: 16, lineHeight: 20 }}>
           Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
           eiusmod tempor incididunt ut labore et dolore magna aliqua. Nam
@@ -57,7 +63,7 @@ export default function App() {
           Vitae nunc sed velit dignissim sodales ut eu sem integer.
         </Text>
 
-        <StatusBar style="auto" />
+     <StatusBar style="auto" />
       </View>
     </ScrollView>
   );
