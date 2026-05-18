@@ -5,11 +5,8 @@ import AntDesign from '@expo/vector-icons/AntDesign';
 
 export default function App() {
   return (
-    <ScrollView>
-
-
+    <ScrollView >
       <View style={styles.container}>
-
         <Image
           source={require('./assets/window.png')}
           style={{
